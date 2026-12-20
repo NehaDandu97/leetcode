@@ -13880,6 +13880,12 @@ class Solution:
             if i == n:
                 return True
         return False
+
+
+	class Solution:
+    def subArrayRanges(self, a: List[int]) -> int:
+        return sum(q for i in range(len(a)) 
+            for q in map(sub,accumulate(a[i:],max),accumulate(a[i:],min)))
         
 
 
