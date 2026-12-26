@@ -13961,7 +13961,15 @@ class Solution:
         else:
            
             return [2, 4, 8][n - 1]
-        
-        
+
+	class Solution:
+    def toggleLightBulbs(self, bulbs: list[int]) -> list[int]:
+        res = []
+        for i in bulbs:
+            if i in res:
+                res.remove(i)
+            else:
+                res.append(i)
+        return sorted(res)
 
 
